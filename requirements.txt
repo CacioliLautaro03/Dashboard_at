@@ -1,0 +1,5 @@
+# Dependencias detectadas desde dashboard.py
+yfinance
+pandas
+ta
+matplotlib
